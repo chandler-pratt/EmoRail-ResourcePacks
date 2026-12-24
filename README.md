@@ -1,5 +1,7 @@
 # 🚂 EmoRail Resource Packs
 
+EmoRail is licensed under the MIT License. All third-party mods, resource packs, locomotives, textures, and other assets remain subject to their respective creators' licenses. EmoRail does not claim ownership of third-party content.
+
 **Your world. Your railroad. Your rules.**
 
 Welcome to the official resource pack repository for **EmoRail**, a Minecraft 1.12.2 modpack focused on realistic railroading, transportation, automation, and infrastructure development.
