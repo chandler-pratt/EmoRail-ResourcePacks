@@ -1,80 +1,166 @@
 # 🚂 EmoRail Resource Packs
 
+**Your world. Your railroad. Your rules.**
+
 Welcome to the official resource pack repository for **EmoRail**, a Minecraft 1.12.2 modpack focused on realistic railroading, transportation, automation, and infrastructure development.
 
-This repository contains additional resource packs used by Immersive Railroading to expand the selection of locomotives, freight cars, passenger cars, and other railroad equipment available in EmoRail.
+This repository contains additional Immersive Railroading resource packs that expand the selection of locomotives, freight cars, passenger cars, and railroad equipment available in EmoRail.
 
-## 📦 Installation Instructions
+## 🚆 Download EmoRail
 
-These resource packs must be downloaded separately from the EmoRail modpack.
+This repository contains the additional resource packs, not the modpack itself.
 
-1. Install the EmoRail modpack through Modrinth.
-2. Download each resource pack ZIP file from this repository.
-3. Open your EmoRail instance folder.
+**[Download EmoRail on Modrinth](https://modrinth.com/project/emorail)**
+
+Please install the modpack before installing the resource packs.
+
+## 📦 Downloading Resource Packs
+
+Downloading the resource packs directly through your web browser is the recommended method.
+
+You do not need Git, GitHub Desktop, Git LFS, or a GitHub account to download the individual resource packs from this public repository.
+
+1. Navigate to the main page of this repository.
+2. Click on the resource pack ZIP file you wish to download.
+3. Click **Download** or **Download raw file**.
+4. Repeat this process for each resource pack you wish to install.
+
+**We recommend downloading all available resource packs for the full EmoRail experience.**
+
+## 🛠️ Installation Instructions
+
+Once you have downloaded the resource packs:
+
+1. Open the Modrinth application.
+2. Select your EmoRail instance.
+3. Open the instance folder.
 4. Locate the `resourcepacks` folder.
-5. Place each downloaded ZIP file into the folder.
+5. Move all downloaded resource pack ZIP files into this folder.
 6. Launch Minecraft.
 7. Navigate to **Options → Resource Packs**.
-8. Enable all downloaded resource packs.
+8. Enable the downloaded resource packs.
 9. Restart Minecraft.
 
-**Do not extract the ZIP files or place them in the mods folder.**
+**Important:**
+- Do not extract the ZIP files.
+- Do not place resource packs in the `mods` folder.
+- Download the individual ZIP files rather than using GitHub's Download ZIP option, as repository archives may not contain the actual Git LFS files.
+- Initial loading may take several minutes. Please be patient.
 
-## 🚆 Included Content
+## 🚂 Included Resource Packs
 
-The resource packs expand Immersive Railroading with:
+The current resource pack collection includes:
+
+- North American Railroads
+- American Diesel Locomotive Pack
+- American Freight Pack
+- AJ's Modern Freight
+- Imperial Railworks
+- Cirtuch's American Trains
+
+Additional resource packs may be added as EmoRail continues to grow.
+
+## 🛤️ Included Content
+
+These resource packs expand Immersive Railroading with a variety of railroad equipment, including:
 
 - American steam locomotives
 - Modern and classic diesel locomotives
-- Freight and passenger cars
-- Tankers, boxcars, hoppers, and flatcars
+- Passenger coaches
+- Boxcars
+- Tankers
+- Covered and open hoppers
+- Flatcars
 - Intermodal rolling stock
+- Cabooses
 - Additional railroad liveries
-- Cabooses and specialty railroad equipment
+- Specialty railroad equipment
+
+Whether you're operating a small regional railroad or building a massive cross-country transportation network, these resource packs provide additional equipment to bring your railroad to life.
 
 ## ⚙️ Compatibility
 
-- **Minecraft:** 1.12.2
-- **Mod Loader:** Forge
-- **Required Mod:** Immersive Railroading
-- **Recommended RAM:** 8–16 GB, depending on installed content
+| Requirement | Specification |
+|---|---|
+| Minecraft Version | 1.12.2 |
+| Mod Loader | Forge |
+| Required Mod | Immersive Railroading |
+| Modpack | EmoRail |
+| Suggested RAM Allocation | 8–16 GB |
+| Development Status | Beta |
 
-Initial loading may take longer due to the number and size of locomotive models and textures.
+Actual memory requirements may vary depending on your computer and the number of resource packs installed.
+
+## 💾 Git LFS
+
+This repository uses Git Large File Storage (Git LFS) to manage large resource pack files.
+
+Regular players downloading individual resource packs through their web browser do not need to install or configure Git LFS.
+
+Developers and community contributors who clone this repository should have Git LFS installed and configured before downloading or uploading resource packs.
 
 ## 🤝 Community Contributions
 
-Want to see more trains in EmoRail? Community contributions are welcome!
+Want to see more trains in EmoRail? Feel free to contribute!
 
-Feel free to submit pull requests to add additional resource packs, update existing packs, or improve documentation.
+Community members are encouraged to submit pull requests to:
+
+- Add additional resource packs.
+- Expand the locomotive and rolling stock selection.
+- Update existing resource packs.
+- Improve documentation.
+- Resolve compatibility issues.
+
+### Contribution Requirements
 
 Before submitting a pull request, please ensure that:
 
-- The resource pack supports Minecraft 1.12.2 and Immersive Railroading.
-- The resource pack has been tested for compatibility.
+- Resource packs are compatible with Minecraft 1.12.2 and EmoRail's version of Immersive Railroading.
+- Resource packs have been tested for compatibility.
 - The original creator permits redistribution.
 - Proper credit is provided to the original creator.
-- The resource pack remains in its original ZIP format.
+- Resource packs remain in their original ZIP format.
+- ZIP files are tracked using Git LFS.
+
+We welcome community contributions and look forward to seeing what everyone brings to EmoRail!
 
 ## 🐛 Bug Reports
 
-If you encounter missing textures, broken locomotive models, compatibility issues, or other resource pack-related problems, please open an issue in this repository.
+Encountered an issue with a resource pack? Feel free to open an issue in this repository.
 
-Include the affected resource pack, a description of the issue, and screenshots or logs when available.
+Please include:
+
+- The affected resource pack.
+- Your EmoRail modpack version.
+- A detailed description of the issue.
+- Screenshots, if applicable.
+- Minecraft logs or crash reports, if available.
+
+For issues unrelated to resource packs, please visit the official EmoRail Modrinth page.
 
 ## 📜 Credits and Licensing
 
-All third-party resource packs belong to their respective creators. EmoRail does not claim ownership of third-party locomotive models, textures, sounds, or other assets.
+All third-party resource packs belong to their respective creators.
 
-Each resource pack remains subject to its original license and distribution permissions.
+EmoRail does not claim ownership of third-party locomotive models, textures, sounds, or other assets. Each resource pack remains subject to its original license and redistribution permissions.
+
+A special thank you to the Immersive Railroading development team and the talented resource pack creators who make projects like EmoRail possible.
 
 ## 🚧 Development Status
 
-EmoRail is currently in beta development. Resource packs may be added, updated, or removed as development continues.
+EmoRail is currently in beta development. Additional resource packs, compatibility improvements, bug fixes, and other updates are planned as development continues.
+
+Resource packs may be added, updated, or removed as necessary.
+
+## 🔗 Official Links
+
+- [EmoRail on Modrinth](https://modrinth.com/project/emorail)
+- [Immersive Railroading on CurseForge](https://www.curseforge.com/minecraft/mc-mods/immersive-railroading)
 
 ---
 
-**EmoRail**
+# EmoRail
 
-*Your world. Your railroad. Your rules.*
+**Your world. Your railroad. Your rules.**
 
-🚂 Connecting the world, one track at a time.
+*Connecting the world, one track at a time.* 🚂
